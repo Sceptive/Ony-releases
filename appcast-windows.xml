@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Ony for Windows</title>
+    <link>https://sceptive.github.io/Ony-releases/appcast-windows.xml</link>
+    <item>
+      <title>Ony 0.1.1-beta</title>
+      <pubDate>Thu, 17 Dec 2026 23:49:16 GMT</pubDate>
+      <sparkle:version>235</sparkle:version>
+      <sparkle:shortVersionString>0.1.1-beta</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Sceptive/Ony/releases/tag/v0.1.1-beta</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/Sceptive/Ony/releases/download/v0.1.1-beta/Ony-0.1.1-beta-windows-x64.msi" type="application/octet-stream" sparkle:os="windows-x64" sparkle:edSignature="iH1S72Lo6dvaTQkFIW82vvXCfJrVOWOl4bzr6HYCm7x8jVKxnkPtL6YZPaHJkqpa0m7GU+hRoP7z+mkdjvPZBQ==" length="26664960" />
+    </item>
+  </channel>
+</rss>
